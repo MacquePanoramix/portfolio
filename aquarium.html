@@ -48,7 +48,7 @@
       </div>
       <figure>
         <img src="images/aquarium-daylight.jpg" width="960" height="540" alt="Sunbeams light a school of colourful fish over green seaweed and rocks" />
-        <figcaption>Daylight over the school and seaweed</figcaption>
+        <figcaption>The aquarium during the day</figcaption>
       </figure>
     </section>
 
@@ -60,14 +60,14 @@
         <p>I wanted it to feel like a living aquarium: the fish move together as a school, but still feel distinct. Of all my projects, this is the one where I’m happiest with the fine-tuning.</p>
         <p>The flocking combines cohesion, separation and alignment with attraction to food and avoidance of the rocks, walls and floor.</p>
         <h3>In the original sketch</h3>
-        <p>Click to drop food into the water. Press <strong>L</strong> to switch between day and night, changing the light and the prototype’s music. The recording does not respond to these inputs.</p>
+        <p>In Processing, click to feed the fish or press <strong>L</strong> to switch between day and night.</p>
       </div>
       <figure class="companion-figure">
         <video controls muted preload="metadata" playsinline poster="images/aquarium-daylight.jpg" aria-label="Recording of the Dynamic Aquarium sketch">
           <source src="images/AquariumDemo.mp4" type="video/mp4" />
           Your browser does not support video. <a href="images/AquariumDemo.mp4">Open the aquarium recording</a>.
         </video>
-        <figcaption>Recording of the aquarium. The controls for feeding and changing the light belong to the original Processing sketch.</figcaption>
+        <figcaption>Recording of the original Processing sketch.</figcaption>
       </figure>
     </section>
 
@@ -89,13 +89,13 @@
             </svg>
             <canvas class="aquarium-study-canvas" width="800" height="320" aria-hidden="true" hidden></canvas>
           </div>
-          <figcaption>Body drawn around a joint chain. This browser study isolates the spine; it is not the full flocking simulation.</figcaption>
+          <figcaption>This demo focuses on a single fish’s spine.</figcaption>
         </figure>
         <div class="aquarium-study-controls" hidden>
-          <p class="aquarium-study-prompt">Guide the fish, then watch the rest of its body follow.</p>
+          <p class="aquarium-study-prompt">Turn the fish’s head and watch its body follow.</p>
           <label for="spine-direction">Head direction <output for="spine-direction" id="spine-direction-value">Straight</output></label>
           <input id="spine-direction" type="range" min="-60" max="60" step="5" value="0" aria-describedby="spine-direction-help" />
-          <p id="spine-direction-help" class="aquarium-study-help">Use the arrow keys or drag the slider. The angle points above or below the rightward direction.</p>
+          <p id="spine-direction-help" class="aquarium-study-help">Use the arrow keys or drag the slider.</p>
           <div class="aquarium-study-buttons">
             <button type="button" id="spine-motion">Play motion</button>
             <button type="button" id="spine-joints" aria-pressed="true">Show joints</button>
@@ -148,7 +148,7 @@ this.fish.updateBody();</code></pre>
         <summary>See the aquarium at night</summary>
         <figure class="companion-figure">
           <a href="images/AquariumStill.png" target="_blank" rel="noopener noreferrer"><img src="images/AquariumStill.png" width="1915" height="1076" alt="Pale blue particles glow between colourful fish above the seaweed" loading="lazy" /></a>
-          <figcaption>Blue glows in the darkened water</figcaption>
+          <figcaption>The blue lights in night mode</figcaption>
         </figure>
       </details>
     </section>
@@ -165,7 +165,7 @@ this.fish.updateBody();</code></pre>
     </section>
   </main>
 
-  <footer><a href="hidden-corner.html" class="hidden-link" aria-label="Visit the hidden corner">✨</a></footer>
+  <footer><a href="hidden-corner.html" class="hidden-link" aria-label="Visit A Quiet Corner">✨</a></footer>
   <button id="audioToggle" class="audio-toggle" type="button" aria-label="Next track" title="Next track">⏭</button>
   <audio id="bgm" preload="metadata" muted data-playlist='["audio/Carroussel Cafe (Instrumental).mp3","audio/Starlit Atelier (Instrumental).mp3","audio/Title_ Waterwheel Café (Instrumental).mp3","audio/dreamy-jazz-slow-background-jazz-music-piano-and-seattle-strings-9998.mp3","audio/lamp Cafe.mp3"]'></audio>
   <script src="script.js?v=20261106"></script>

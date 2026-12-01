@@ -1472,7 +1472,10 @@ main > section:last-of-type { border-bottom: none; }
   padding: 0.9rem 1rem 0.85rem;
   border-radius: 9px;
   background: #f7f2e9;
-  color: #6a605d;
+  color: #5d5452;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
   text-decoration: none;
   box-shadow: 0 9px 16px rgba(111, 96, 91, 0.07);
   transform: rotate(-2.3deg);
@@ -1485,7 +1488,7 @@ main > section:last-of-type { border-bottom: none; }
   position: absolute;
   top: -0.6rem;
   left: 50%;
-  width: 84px;
+  width: 60px;
   height: 17px;
   border-radius: 6px;
   background: rgba(190, 170, 206, 0.38);
@@ -1501,21 +1504,6 @@ main > section:last-of-type { border-bottom: none; }
   font-size: 0.46rem;
   color: rgba(173, 160, 182, 0.34);
   transform: rotate(10deg);
-}
-
-.github-note-title {
-  font-size: 1rem;
-  font-weight: 600;
-  margin-bottom: 0.32rem;
-  color: #5d5452;
-  letter-spacing: 0.01em;
-}
-
-.github-note-subtitle {
-  font-size: 0.86rem;
-  line-height: 1.52;
-  opacity: 0.78;
-  color: #807572;
 }
 
 .github-note:hover {

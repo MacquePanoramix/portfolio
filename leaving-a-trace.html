@@ -46,7 +46,7 @@
           <span><strong>Team:</strong> Six people</span>
         </div>
       </div>
-      <figure><img src="images/Leaving%20a%20trace%20installation.jpg" alt="A projected landscape and figure inside the installation" /><figcaption>The landscape in its physical space</figcaption></figure>
+      <figure><img src="images/Leaving%20a%20trace%20installation.jpg" alt="A projected landscape and figure inside the installation" /><figcaption>The projected landscape inside the installation</figcaption></figure>
     </section>
 
     <section class="companion-panel companion-layout trace-introduction">
@@ -64,18 +64,18 @@
     <section class="companion-panel companion-layout">
       <div class="companion-copy">
         <h2>A concept sketch</h2>
-        <p>This sketch explores another way for visitors to affect a landscape, using litter and recycling. Its handwritten notes imagine projection across the table and a figure representing nature.</p>
-        <p>The installation described above uses a factory interaction; the sketch preserves a different idea for the experience.</p>
+        <p>My teammates drew this when we already knew we wanted a landscape and a mannequin to represent nature. Both stayed at the centre of the installation. We were still figuring out how people would interact with it. We started with litter and recycling, and ended up with factories that visitors could place and remove.</p>
       </div>
       <figure class="companion-figure">
           <a href="images/Leaving%20a%20trace%20concept%20sketch.png" target="_blank" rel="noopener noreferrer"><img src="images/Leaving%20a%20trace%20concept%20sketch.png" alt="Concept sketch showing a figure and a landscape with handwritten ideas for visitor interaction" loading="lazy" /></a>
-        <figcaption>Concept sketch</figcaption>
+        <figcaption>My teammates’ sketch for the litter and recycling idea</figcaption>
       </figure>
     </section>
 
     <section class="companion-panel trace-prototype" aria-labelledby="prototype-title">
       <p class="companion-eyebrow">A look at the prototype</p>
       <h2 id="prototype-title">A landscape that changes over time</h2>
+      <p>After trying some early versions and getting feedback from our teacher, I wanted the landscape’s response to be a bit more chaotic. What happened when you placed a factory was not so straightforward, but you could still follow what was going on.</p>
       <p>I tuned the simulation so that when you place a factory, the brittle, grey ground spreads quickly, almost like a disease. When you remove enough factories, nature starts to fight back. Once they’re all gone, the green takes over quickly. I worked on how it spread so the landscape would grow back in a way that felt natural.</p>
       <p>These three moments come from a recording of a six-factory Processing prototype: urban areas spread across the green field, and later green patches appear again among them.</p>
       <div class="trace-filmstrip">
@@ -89,30 +89,27 @@
     <section class="companion-panel" aria-labelledby="installation-title">
       <p class="companion-eyebrow">The physical piece</p>
       <h2 id="installation-title">A world to step into</h2>
-      <p>The installation brought the landscape into a space of its own. Visitors could place and remove factories and watch the scene respond.</p>
       <div class="trace-physical-grid">
         <figure class="companion-figure">
           <a href="images/Leaving%20a%20trace%20installation.jpg" target="_blank" rel="noopener noreferrer"><img src="images/Leaving%20a%20trace%20installation.jpg" alt="Projected landscape and figure inside the Leaving a Trace installation" loading="lazy" /></a>
-          <figcaption>The installation</figcaption>
+          <figcaption>The mannequin beside the projected landscape</figcaption>
         </figure>
         <figure class="companion-figure">
           <a href="images/Installation%20tent.jpg" target="_blank" rel="noopener noreferrer"><img src="images/Installation%20tent.jpg" alt="The tent housing the Leaving a Trace installation" loading="lazy" /></a>
-          <figcaption>The installation space</figcaption>
+          <figcaption>The tent that housed the installation</figcaption>
         </figure>
       </div>
     </section>
 
     <section class="companion-panel" aria-labelledby="system-title">
-      <p class="companion-eyebrow">Behind the scene</p>
-      <h2 id="system-title">From a signal to a landscape</h2>
-      <p>In the Processing files, an Arduino connection supplies factory states to a grid-based simulation. The sketch combines the expanding urban areas with a system for nature to reclaim space.</p>
+      <h2 id="system-title">How the landscape responds</h2>
+      <p>When someone places a factory, a signal tells Processing which factory is active. The grey area spreads from there, and green can grow back around its edges. The Processing version shown here runs that change on a grid.</p>
       <div class="trace-process">
-        <article><span>01</span><h3>Factory states</h3><p>Serial messages switch the simulation’s factories on or off.</p></article>
-        <article><span>02</span><h3>Urban growth &amp; nature</h3><p>Active factories expand and repair urban cells; nature affects their edges and can reclaim them.</p></article>
+        <article><span>01</span><h3>Detecting the factories</h3><p>The Arduino sends serial messages as factories are placed or removed.</p></article>
+        <article><span>02</span><h3>Grey ground and returning green</h3><p>Active factories expand and repair grey cells on the grid. Green can reclaim cells around the edges.</p></article>
         <article><span>03</span><h3>Drawing the ground</h3><p>Layered noise gives the ground grass, moss and pebble textures, while gravel appears around urban areas.</p></article>
         <article><span>04</span><h3>Listening to the landscape</h3><p>Wind and birds change with urban coverage, alongside industrial sounds linked to active factories.</p></article>
       </div>
-      <p class="trace-note">This is a look at a Processing version of the project.</p>
     </section>
 
     <section class="companion-panel companion-credits">
@@ -127,7 +124,7 @@
 
   <button id="audioToggle" class="audio-toggle" type="button" aria-label="Next track" title="Next track">⏭</button>
   <audio id="bgm" preload="metadata" muted data-playlist='["audio/Carroussel Cafe (Instrumental).mp3","audio/Starlit Atelier (Instrumental).mp3","audio/Title_ Waterwheel Café (Instrumental).mp3","audio/dreamy-jazz-slow-background-jazz-music-piano-and-seattle-strings-9998.mp3","audio/lamp Cafe.mp3"]'></audio>
-  <footer><a href="hidden-corner.html" class="hidden-link" aria-label="Visit the hidden corner">✨</a></footer>
+  <footer><a href="hidden-corner.html" class="hidden-link" aria-label="Visit A Quiet Corner">✨</a></footer>
   <script src="script.js?v=20261106"></script>
 </body>
 </html>
